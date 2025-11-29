@@ -1,0 +1,65 @@
+0594128735,j1,555.0,40000.0,DOLLAR,Jericho,AL_Nabi Musa,residential,Private,Approved,Local Municipality,true,None,Khamis Ibrahim
+0599666682,j2,519.0,240000.0,SHEKEL,Jericho,AL_Nabi Musa,commercial,Private,Approved,Local Municipality,true,None,Hala Taysir
+0599994482,j3,508.0,210000.0,SHEKEL,Jericho,AL_Nabi Musa,industrial,Private,Approved,Local Municipality,true,None,Rami Khaled
+0598363638,j4,590.0,30000.0,JORDANIAN_DINAR,Jericho,Al-Ouja,agricultural,Private,Approved,Local Municipality,true,None,Monther
+0598333241,j5,252.0,20000.0,DOLLAR,Jericho,AL_Nabi Musa,residential,Private,Rejected,Local Municipality,true,None,Hussam Ahmed
+0569222288,j6,809.0,60000.0,JORDANIAN_DINAR,Jericho,AL_Nabi Musa,commercial,Private,Approved,Local Municipality,true,None,Abeer Abd Al-Rahim
+0597353539,j7,921.0,65000.0,DOLLAR,Jericho,AL_Nabi Musa,commercial,Private,Rejected,Local Municipality,true,None,Mahmoud Ali
+0596555587,j8,731.0,50000.0,DOLLAR,Jericho,Amman Street,residential,Private,Approved,Local Municipality,true,None,Ahmad Majed
+0598757568,h1,600.0,725000.0,DOLLAR,Hebron,Ras al-Jora,residential,Private,Approved,Local Municipality,true,None,Lina Hasan
+0596222321,h2,350.0,39000.0,JORDANIAN_DINAR,Hebron,Wadi al-Hariyah,agricultural,Private,Rejected,Local Municipality,true,None,Karim Nasser
+0594141568,h3,510.0,58000.0,DOLLAR,Hebron,Ein Sarah,industrial,Private,Approved,Local Municipality,true,None,Sara Fayyad
+0597622664,h4,280.0,33000.0,JORDANIAN_DINAR,Hebron,Al-Hawooz,commercial,Private,Approved,Local Municipality,true,None,Marwa Khaled
+0597562193,h5,470.0,62000.0,JORDANIAN_DINAR,Hebron,Al-Samu,residential,Private,Approved,Local Municipality,true,None,Musab Amin
+0594506831,h6,510.0,68000.0,DOLLAR,Hebron,Al-Samu,agricultural,Private,Rejected,Local Municipality,true,None,Mousa Ali
+0598162152,h7,445.0,59000.0,DOLLAR,Hebron,Yatta,residential,Private,Approved,Local Municipality,true,None,Zaid Eid
+0597434334,h8,420.0,48000.0,DOLLAR,Hebron,Jabal Jawhar,industrial,Private,Approved,Local Municipality,true,None,Omar Salim
+0594506831,b1,420.0,33000.0,JORDANIAN_DINAR,Bethlehem,Al-Duheisha,residential,Private,Approved,Local Municipality,true,None,Musa Ali
+0598290123,b2,380.0,30500.0,SHEKEL,Bethlehem,Beit Jala,industrial,Private,Approved,Local Municipality,true,None,Ali Awad
+0598301234,b3,450.0,36000.0,JORDANIAN_DINAR,Bethlehem,Beit Sahour,industrial,Private,Approved,Local Municipality,true,None,Anas Ali
+0598312345,b4,500.0,40000.0,DOLLAR,Bethlehem,Bethlehem City,residential,Private,Approved,Local Municipality,true,None,Mohammed Ali
+0598356789,b5,420.0,36500.0,DOLLAR,Bethlehem,Bethlehem City,residential,Private,Rejected,Local Municipality,true,None,Lina Joudeh
+0598334567,b6,350.0,32000.0,DOLLAR,Bethlehem,Beit Jala,commercial,Private,Approved,Local Municipality,true,None,Hadi Amin
+0598323456,b7,400.0,32000.0,JORDANIAN_DINAR,Bethlehem,Al-Khader,agricultural,Private,Approved,Local Municipality,true,None,Rami Khaled
+0598345678,b8,380.0,33500.0,JORDANIAN_DINAR,Bethlehem,Beit Sahour,residential,Private,Approved,Local Municipality,true,None,Asel Hamoudeh
+0598201243,r1,410.0,32000.0,JORDANIAN_DINAR,Ramallah,Al-Bireh,residential,Private,Approved,Local Municipality,true,None,Ahmad Ashraf
+0598223456,r2,357.0,390000.0,SHEKEL,Ramallah,Beit Rima,residential,Private,Approved,Local Municipality,true,None,Abd AlNasser
+0598212345,r3,350.0,37000.0,DOLLAR,Ramallah,Ramallah City,residential,Private,Approved,Local Municipality,true,None,Lina Awad
+0598267890,r4,460.0,39000.0,DOLLAR,Ramallah,Deir Ghassana,residential,Private,Approved,Local Municipality,true,None,Anas Mazen
+0598245678,r5,380.0,31000.0,JORDANIAN_DINAR,Ramallah,Birzeit,industrial,Private,Rejected,Local Municipality,true,None,Yara Joudeh
+0598234567,r6,500.0,40000.0,DOLLAR,Ramallah,Ein Yabrud,residential,Private,Approved,Local Municipality,true,None,Ali Hamoudeh
+0598278901,r7,585.0,39520.0,JORDANIAN_DINAR,Ramallah,Al-Tira,agricultural,Private,Approved,Local Municipality,true,None,Omar Sabri
+0598278801,r8,690.0,33650.0,DOLLAR,Ramallah,Ramallah City,residential,Private,Approved,Local Municipality,true,None,Adeb Rami
+0598367890,J1,550.0,30000.0,JORDANIAN_DINAR,Jenin,Jenin City,residential,Private,Approved,Local Municipality,true,None,Rami Khaled
+0598378701,J2,400.0,34500.0,DOLLAR,Jenin,Arraba,commercial,Private,Approved,Local Municipality,true,None,Hala Taysir
+0598389012,J3,500.0,23000.0,JORDANIAN_DINAR,Jenin,Marj Ibn Amer,agricultural,Private,Approved,Local Municipality,true,None,Omar Nasser
+0598390123,J4,450.0,35000.0,DOLLAR,Jenin,Ya‘bad,residential,Private,Approved,Local Municipality,true,None,Anas Ali
+0598404231,J5,380.0,32500.0,DOLLAR,Jenin,Jenin City,residential,Private,Approved,Local Municipality,true,None,Lina Khalil
+0598434576,J6,500.0,35000.0,DOLLAR,Jenin,Harithiya,industrial,Private,Approved,Local Municipality,true,None,Sabri Mohammed
+0598222231,J7,790.0,365000.0,SHEKEL,Jenin,Jenin City,commercial,Private,Approved,Local Municipality,true,None,Mohammed Amin
+0597838336,J8,803.0,36800.0,JORDANIAN_DINAR,Jenin,Arraba,agricultural,Private,Approved,Local Municipality,true,None,Musab Ali
+0598701123,g1,500.0,31500.0,DOLLAR,Gaza,Gaza City,residential,Private,Rejected,Local Municipality,true,None,Yousef Samir
+0598702244,g2,800.0,325000.0,SHEKEL,Gaza,Khan Yunis,residential,Private,Rejected,Local Municipality,true,None,Hadi Saleh
+0598703366,g3,650.0,33300.0,JORDANIAN_DINAR,Gaza,Rafah,residential,Private,Rejected,Local Municipality,true,None,Tamer Qasem
+0598704488,g4,451.0,29500.0,JORDANIAN_DINAR,Gaza,Deir al-Balah,commercial,Private,Rejected,Local Municipality,true,None,Samer Fares
+0598373773,g5,560.0,32100.0,DOLLAR,Gaza,Jabalia,residential,Private,Rejected,Local Municipality,true,None,Nour Nafez
+0592636336,g6,560.0,36600.0,JORDANIAN_DINAR,Gaza,Beit Lahia,industrial,Private,Approved,Local Municipality,true,None,Malak Issa
+0598708833,g7,520.0,42200.0,JORDANIAN_DINAR,Gaza,Khan Yunis,industrial,Private,Rejected,Local Municipality,true,None,Layan Raji
+0598707722,g8,470.0,38000.0,DOLLAR,Gaza,Gaza City,residential,Private,Approved,Local Municipality,true,None,Rahaf Omar
+0598711144,n1,430.0,34500.0,DOLLAR,Nablus,Nablus City,commercial,Private,Approved,Local Municipality,true,None,Fares Hamdan
+0598712255,n2,391.0,31000.0,DOLLAR,Nablus,Beit Furik,commercial,Private,Approved,Local Municipality,true,None,Adnan Shaker
+0598713366,n3,520.0,41500.0,DOLLAR,Nablus,Asira ash-Shamaliya,agricultural,Private,Approved,Local Municipality,true,None,Marwan Zaid
+0598714477,n4,480.0,37500.0,JORDANIAN_DINAR,Nablus,Balata,commercial,Private,Approved,Local Municipality,true,None,Jad Nimer
+0598715588,n5,360.0,29500.0,DOLLAR,Nablus,Askar,residential,Private,Rejected,Local Municipality,true,None,Rima Saeed
+0598716699,n6,410.0,33000.0,DOLLAR,Nablus,Ein Beit al-Ma,residential,Private,Approved,Local Municipality,true,None,Tasneem Fadi
+05987177711,n7,450.0,36000.0,JORDANIAN_DINAR,Nablus,Nablus City,industrial,Private,Approved,Local Municipality,true,None,Laith Kareem
+0598718822,n8,500.0,40000.0,JORDANIAN_DINAR,Nablus,Beita,commercial,Private,Approved,Local Municipality,true,None,Rafeef Jaber
+0598721133,q1,420.0,44000.0,DOLLAR,Jerusalem,Beit Hanina,residential,Private,Approved,Local Municipality,true,None,Amin Safwan
+0598722244,q2,380.0,39500.0,DOLLAR,Jerusalem,Shuafat,industrial,Private,Rejected,Local Municipality,true,None,Rashed Adel
+0598723355,q3,460.0,47000.0,SHEKEL,Jerusalem,At-Tur,commercial,Private,Approved,Local Municipality,true,None,Salah Muneer
+0598724466,q4,510.0,50000.0,JORDANIAN_DINAR,Jerusalem,Abu Dis,industrial,Private,Approved,Local Municipality,true,None,Mohannad Iyad
+0598725577,q5,350.0,37000.0,DOLLAR,Jerusalem,Silwan,industrial,Private,Rejected,Local Municipality,true,None,Dana Basel
+0598726688,q6,400.0,41000.0,JORDANIAN_DINAR,Jerusalem,Sur Baher,residential,Private,Approved,Local Municipality,true,None,Rama Fathi
+0598727799,q7,430.0,45000.0,DOLLAR,Jerusalem,Wadi al-Joz,agricultural,Private,Approved,Local Municipality,true,None,Joud Kamel
+0598728811,q8,520.0,52000.0,DOLLAR,Jerusalem,Sheikh Jarrah,residential,Private,Approved,Local Municipality,true,None,Majd Rayyan
+0592758341,r10,1800.0,2452000.0,SHEKEL,Ramallah,Ramallah City,commercial,Private,Approved,Local Municipality,true,None,Iyad Ashraf

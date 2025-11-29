@@ -1,0 +1,3 @@
+e6ad1590-3564-40bc-a093-d9d31f41367b|Green Field|1000.0|50000.0|agricultural|Private|Available|Local Authority|Available
+603aab29-efac-4906-89a5-2708f98a4d50|Downtown Lot|200.0|120000.0|commercial|Private|Available|City Council|Available
+f63b93b0-6802-4e30-ba40-4df33039e479|Car Factory|250.0|130000.0|industrial||Available|private|Available

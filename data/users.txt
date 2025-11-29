@@ -1,0 +1,12 @@
+1763461491897,ahmad123,ahmad123,ahmad123@terravest.com,admin,All,SHEKEL
+1763461842197,zaid123,123456,zaid123@terravest.com,user,All,SHEKEL
+1763646983754,Ahmad123,ahmad123,Ahmad123@terravest.com,admin,All,SHEKEL
+1763647959386,ahmad12,ahmad123,ahmad@gmail.com,admin,All,SHEKEL
+1763651950553,ahmad,123456Aa,ahmad@gmail.com,user,All,SHEKEL
+1763898659726,ahmad1,123456Aa,ahmad@gmail.com,admin,All,SHEKEL
+1763899176297,abdallah,Aa123456,abdallahali@hotmail.com,admin,All,SHEKEL
+1764070117726,abdallah2,123456Aa,abdallah.adham@hotmail.com,admin,All,SHEKEL
+1764070175221,abdallah3,123456As,abdallah@hotmail.com,user,All,SHEKEL
+1764143327634,123123,123456Aa,123123@123123,user,All,SHEKEL
+1764145493558,ahmad23,123456aA,ahmad@gmail.com,admin,All,SHEKEL
+1764210122691,User123,User1234,User123@gmail.com,user,All,SHEKEL
